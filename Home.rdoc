@@ -30,10 +30,9 @@ Metodos:
 - nombreMap.values(); // Devuelve una "Collection" con los valores del Map
 
 Para recorrer un mapa: 
-`
-`Iterator it = nombreMapa.keySet().iterator();`
-`while(it.hasNext()){`
-  `Integer key = it.next();`
-  `System.out.println("Clave: " + key + " -> Valor: " + nombreMapa.get(key));`
-`}`
-`
+
+Iterator it = nombreMapa.keySet().iterator();
+while(it.hasNext()){
+  Integer key = it.next();
+  System.out.println("Clave: " + key + " -> Valor: " + nombreMapa.get(key));
+}
